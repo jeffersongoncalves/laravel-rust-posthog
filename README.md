@@ -2,6 +2,10 @@
 
 # Laravel Rust PostHog
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-posthog?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-posthog/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-posthog/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-posthog/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-posthog?style=flat-square)](LICENSE.md)
+
 PostHog client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - event capture, single and batch, plus identify and alias;
