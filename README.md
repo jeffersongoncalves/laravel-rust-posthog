@@ -22,7 +22,7 @@ Rust port of [jeffersongoncalves/laravel-posthog](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-posthog = { git = "https://github.com/jeffersongoncalves/laravel-rust-posthog" }
+laravel-rust-posthog = "0.2"
 ```
 
 ```rust
