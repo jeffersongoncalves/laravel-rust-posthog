@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-posthog"
+name = "jeffersongoncalves-laravel-rust-posthog"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "PostHog client for Laravel for Rust: capture, identify, feature f
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-posthog"
 keywords = ["laravel", "posthog", "analytics", "feature-flags", "api-client"]
+
+[lib]
+name = "laravel_rust_posthog"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
